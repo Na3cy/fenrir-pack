@@ -1,0 +1,45 @@
+name: Add, update or remove a mod
+description: Propose a change to the mod lists.
+labels: [mod list]
+body:
+  - type: dropdown
+    id: action
+    attributes:
+      label: Change
+      options:
+        - Add a mod
+        - Update a mod
+        - Remove a mod
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Mod name and exact version
+      placeholder: "Chunky 1.4.52"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official download page
+      placeholder: "https://modrinth.com/mod/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: side
+    attributes:
+      label: Which list
+      options:
+        - Client-only
+        - Both
+        - Server-only
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What does it add, and does an installed mod already do this?
+    validations:
+      required: true
