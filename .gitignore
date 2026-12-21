@@ -1,0 +1,56 @@
+# Never commit game data, player data or personal files.
+# Worlds and player data
+world/
+world-*/
+saves/
+playerdata/
+stats/
+advancements/
+usercache.json
+ops.json
+whitelist.json
+banned-players.json
+banned-ips.json
+
+# Logs, crashes and debug output
+logs/
+crash-reports/
+debug/
+*.log
+
+# Client files with personal data
+screenshots/
+journeymap/
+servers.dat
+servers.dat_old
+options.txt
+command_history.txt
+instance.cfg
+
+# Server runtime files
+eula.txt
+server.properties
+libraries/
+versions/
+.fabric/
+
+# Other people's files (link to downloads instead)
+*.jar
+*.zip
+*.mrpack
+resourcepacks/
+shaderpacks/
+
+# Run, build and IDE folders
+run/
+build/
+.gradle/
+.idea/
+.vscode/
+out/
+*.iml
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
